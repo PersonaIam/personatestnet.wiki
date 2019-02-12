@@ -13,15 +13,15 @@ Available Pages:
 
 
 -   [Persona Documentation](Persona-Documentation_44924929.html)
-    -   [\[DESIGN\] Attribute Consumption Rewards](108822529.html)
+    -   [\[DESIGN\] Attribute Consumption Rewards](Attribute-Consumption-Rewards.html)
 
     <!-- -->
 
-    -   [\[DESIGN\] Attribute Expiration and Active/Inactive state](163643393.html)
+    -   [\[DESIGN\] Attribute Expiration and Active/Inactive state](Attribute-Expiration-and-Active-Inactive-state.html)
 
     <!-- -->
 
-    -   [\[DESIGN\] Attribute Update](180518918.html)
+    -   [\[DESIGN\] Attribute Update](Attribute-Update.html.html)
 
     <!-- -->
 
@@ -49,7 +49,7 @@ Available Pages:
 
     <!-- -->
 
-    -   [\[DESIGN\] Attribute Document Associations](209125377.html)
+    -   [\[DESIGN\] Attribute Document Associations](Attribute-Document-Associations.html)
 
     <!-- -->
 
@@ -57,11 +57,11 @@ Available Pages:
 
     <!-- -->
 
-    -   [\[DESIGN\] Attribute Validation](223150081.html)
+    -   [\[DESIGN\] Attribute Validation](Attribute-Validation.html)
 
     <!-- -->
 
-    -   [\[DESIGN\] Providers, Services, Identity Use](248840193.html)
+    -   [\[DESIGN\] Providers, Services, Identity Use](Providers-Services-Identity-Use.html)
 
     <!-- -->
 
