@@ -11,7 +11,7 @@
 Available Pages:
 ----------------
 
--   [Persona Development](Persona-Development_65553.html) <img src="assets/images/icons/contenttypes/home_page_16.png" width="16" height="16" />
+-   [Persona Development](Persona-Development.html) <img src="assets/images/icons/contenttypes/home_page_16.png" width="16" height="16" />
     -   [Blockchain and the GDPR](Blockchain-and-the-GDPR_183894019.html)
 
     <!-- -->
