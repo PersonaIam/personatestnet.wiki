@@ -12,55 +12,6 @@ Available Pages:
 ----------------
 
 -   [Persona Development](Persona-Development_65553.html) <img src="assets/images/icons/contenttypes/home_page_16.png" width="16" height="16" />
-    -   [Blockchain and the GDPR](Blockchain-and-the-GDPR_183894019.html)
-
-    <!-- -->
-
-    -   [Decision log](Decision-log_26181634.html)
-        -   [Persona Decisions](Persona-Decisions_26279940.html)
-            -   [Attribute's expiration logic](Attribute%27s-expiration-logic_89784370.html)
-
-            <!-- -->
-
-            -   [EUR-PRSN conversion](EUR-PRSN-conversion_87064583.html)
-
-            <!-- -->
-
-            -   [Extend validity of a attribute](Extend-validity-of-a-attribute_86900740.html)
-
-            <!-- -->
-
-            -   [KYC 1 EUR payment should be validated by the notaries](KYC-1-EUR-payment-should-be-validated-by-the-notaries_86835208.html)
-
-            <!-- -->
-
-            -   [Notarization red-flags logic](Notarization-red-flags-logic_95879190.html)
-
-            <!-- -->
-
-            -   [Should a notary have more "power" then others based on his activity?](86835201.html)
-
-            <!-- -->
-
-            -   [Should we display number of notarization done on a Persona Notary's dashboard?](87064577.html)
-
-            <!-- -->
-
-            -   [What are the Persona rewards and how are they managed?](26148866.html)
-
-            <!-- -->
-
-            -   [Persona Email Add-On](Persona-Email-Add-On_374898689.html)
-
-            <!-- -->
-
-            -   [Telegram&Slack add-on/bot](377978884.html)
-
-        <!-- -->
-
-        -   ["Invite a friend" workflow](245399553.html)
-
-    <!-- -->
 
     -   [Persona Documentation](Persona-Documentation_44924929.html)
         -   [\[DESIGN\] Attribute Consumption Rewards](108822529.html)
@@ -130,20 +81,7 @@ Available Pages:
 
         -   [Invite friend implementation](Invite-friend-implementation_388595713.html)
 
-    <!-- -->
-
-    -   [Technical Paper](Technical-Paper_159940609.html)
-
-    <!-- -->
-
-    -   [Persona Planning - Jan-Apr 2019](Persona-Planning---Jan-Apr-2019_324567062.html)
-
-    <!-- -->
-
     -   [Infrastructure](Infrastructure_385941505.html)
-        -   [IDENTITY API](IDENTITY-API_374112257.html)
-
-        <!-- -->
 
         -   [Persona Explorer](Persona-Explorer_386007043.html)
 
