@@ -1,5 +1,4 @@
 1.  <span>[Persona Development](Home)</span>
-2.  
 3.  <span>[Decision log](Decision-log_26181634.html)</span>
 
 <span id="title-text"> Persona Development : Persona Decisions </span>
