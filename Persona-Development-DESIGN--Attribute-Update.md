@@ -1,0 +1,81 @@
+1.  <span>[Persona Development](index.html)</span>
+2.  <span>[Persona Development](Persona-Development_65553.html)</span>
+3.  <span>[Persona Documentation](Persona-Documentation_44924929.html)</span>
+
+<span id="title-text"> Persona Development : \[DESIGN\] Attribute Update </span>
+================================================================================
+
+Created by <span class="author"> Remus Golgot</span>, last modified on Jan 17, 2019
+
+The following document details the chosen design of the attribute update mechanism and the drawbacks of alternative approaches.
+
+**<span style="color: rgb(128,0,128);">Proposed Solution</span>**
+-----------------------------------------------------------------
+
+-   Prerequisite
+    -   **The system should support multiple attributes of the same type for a given owner**
+        -   If the user wants to keep using his old attribute value as well as the new one, he should create a new attribute, not update the old one**
+            **
+
+-   Requirement :
+    -   **Either the attribute *value* or the attribute *expireTimestamp* must change in order for an update to take place**
+        -   If the update request contains both the *value* and the *expireTimestamp* the same as the existing ones, nothing is being done
+            -   Thus it prevents the unnecessary spending of an *updateAttribute* fee for an update that actually does nothing
+
+-   Flow :
+    -   updating an attribute overrides the old *value* of that attribute with the new given *value*
+    -   updating an attribute overrides the old *expireTimestamp* value of that attribute with the new *expireTimestamp*
+    -   after an attribute is updated
+        -   It becomes inactive → can no longer be used in any of the identity use or consumption flows
+        -   The incomplete validation requests made before the update are discarded and their validation is impossible, as well as any other action
+    -   if the attribute gathers 1 new validation within a calendar year, it becomes active and can be used in all the flows
+        -   Only validations made based on requests that came after the last update are considered
+
+**PROs**
+
+-   Only one pair of *&lt;owner, attribute\_type&gt;* is saved in the blockchain for a given attribute ( reduced complexity )
+-   The support for multiple attributes of the same type is still permitted. It can be useful for attributes like emails, phone numbers, etc.
+
+<span style="color: rgb(255,102,0);">Alternative solutions ( discarded )</span>
+
+<span style="color: rgb(255,102,0);">Keeping the old value</span>
+
+-   Updating an attribute means creating a new attribute instance, which does not affect the existing attribute
+    -   if the old attribute is active, it remains so and can still be shared, consumed, etc.
+-   When the new attribute gathers the required validations, the old one is effectively replaced
+
+**PROs**
+
+-   User can still use the old attribute ( if active and not expired ) before gathering all the validations of the new one
+
+**CONs**
+
+-   Required validations may vary between services and providers
+-   Harder to implement support for multiple attribute types per owner 
+    -   After the replacement of the old value, the user will no longer be able to use that attribute ( which may still be active/not expired )
+    -   If the old attribute it is not replaced after it expires, but instead kept in the system, then the blockchain will store redundant data
+        -   Cleanup of this redundant data may be possible, and who would pay the fees for this hypothetical cleanup ?
+
+       
+
+<span style="color: rgb(255,102,0);">Attribute Type based decision</span>
+
+-   A combination between the proposed solution and <span style="color: rgb(255,102,0);">Keeping the old value</span>, where the decision on whether or not to keep the old value is made based on the attribute type
+-   Has all the **CONs** of <span style="color: rgb(255,102,0);">Keeping the old value</span>, with additional ones :
+    -   The cyclomatic complexity is bigger, now a check for the attribute type is also necessary
+    -   Harder to extend/maintain
+    -   Loss of cohesion and consistency
+
+<span style="color: rgb(255,102,0);">Attribute State based decision</span>
+
+-   A combination between the proposed solution and <span style="color: rgb(255,102,0);">Keeping the old value</span>, where the decision on whether or not to keep the old value is made based on the attribute state
+    -   If the attribute is inactive or expired, the proposed solution is followed ( attribute is replaced )
+    -   If the attribute is active and not expired, <span style="color: rgb(255,102,0);">Keeping the old value</span> is followed
+-   Has all the **CONs** of <span style="color: rgb(255,102,0);">Keeping the old value</span>, with additional ones :
+    -   The cyclomatic complexity is bigger, now a check for the attribute state is also necessary
+    -   Harder to extend/maintain
+    -   Loss of cohesion and consistency
+
+Document generated by Confluence on Feb 07, 2019 20:54
+
+[Atlassian](http://www.atlassian.com/)
